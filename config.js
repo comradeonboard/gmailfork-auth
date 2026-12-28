@@ -2,7 +2,7 @@
 // Create a Web application OAuth client ID in Google Cloud Console and paste it here.
 // Authorized JavaScript origins must include your local and GitHub Pages origins.
 window.AUTH_CONFIG = {
-  clientId: "YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com",
+  clientId: "319449661886-pb3njmfc92c3ipkjm4c71sh9d6uq65pr.apps.googleusercontent.com",
 
   // Base identity scopes: lets us display the signed-in account's email.
   baseScopes: [
