@@ -21,6 +21,11 @@ Google grants it, and keeps the access token in memory only.
    and enabled `gmail.googleapis.com` (Gmail API) via CLI.
 5. Added `gmail.readonly` to the requested scopes and a live Gmail API call
    (`users/me/labels/UNREAD`) that appears only after Google grants that scope.
+6. Created the Web application OAuth client `gmailfork` in Google Auth Platform
+   (`my-vs-code-509720`) with Authorized JavaScript origins
+   `https://comradeonboard.github.io` and `http://localhost:8000`, and stored
+   its **Client ID** (public value) in `config.js`. The **Client secret** is
+   intentionally not stored in this repo — this browser-only flow doesn't need it.
 
 ## Setup (about 5 minutes)
 
